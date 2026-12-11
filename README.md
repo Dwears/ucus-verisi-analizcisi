@@ -41,11 +41,11 @@ Kod çalıştığında özet sonuçlar terminale yazdırılır ve grafik `ucus_a
 --------------------------------------------------
 ROKET UÇUŞ ÖZETİ
 --------------------------------------------------
-Filtreli Apogee İrtifası : 721.08 m
-Apogee Zamanı            : 12.1 s
-Ham Veri Max (Gürültülü) : 725.51 m (@ 11.75 s)
-Maksimum Hız             : 137.16 m/s
-Motor Yanma Bitişi       : 3.75 s
-Gerçek Zamanlı Apogee    : 13.0 s anında tespit edildi
+Filtreli Apogee İrtifası : 722.22 m
+Apogee Zamanı            : 11.75 s
+Ham Veri Max (Gürültülü) : 727.91 m (@ 11.45 s)
+Maksimum Hız             : 143.17 m/s
+Motor Yanma Bitişi       : 3.7 s
+Gerçek Zamanlı Apogee    : 12.8 s anında tespit edildi
 --------------------------------------------------
 ```
